@@ -10,3 +10,5 @@ shiori,yaya.dll
 icon,icon.ico
 readme.charset,UTF-8
 balloon,ふきだし７ No.5（青）
+metainfo,https://raw.githubusercontent.com/nikolat/jong-rinrin/main/.ukagaka/
+githubrepo,https://github.com/nikolat/jong-rinrin
